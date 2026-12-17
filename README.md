@@ -2,7 +2,7 @@
 
 > Turns a folder of lecture or meeting recordings into text transcripts, subtitles and timestamped Markdown, on your own machine, with no cloud upload.
 
-![ClearScribe batch window after a run](clearscribe/screenshots/clearscribe-window.png)
+![ClearScribe transcribing a folder of recordings](clearscribe/screenshots/clearscribe-demo.gif)
 
 **Live demo:** none. ClearScribe is a desktop app, so it runs locally with the steps below.
 
